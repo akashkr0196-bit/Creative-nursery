@@ -1,0 +1,321 @@
+/* 
+ * ERP Student ID Card Styling Sheet
+ * CR80 Widescreen Standard Vertical Format (350px x 550px)
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+/* Card Container */
+.id-card {
+    width: 350px;
+    height: 550px;
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    font-family: 'Outfit', sans-serif;
+    box-sizing: border-box;
+    background-image: radial-gradient(circle at 100% 0%, rgba(233, 30, 99, 0.03) 0%, transparent 40%),
+                      radial-gradient(circle at 0% 100%, rgba(12, 91, 187, 0.03) 0%, transparent 40%);
+}
+
+/* Pink Top Header */
+.id-card-header {
+    background: linear-gradient(135deg, #f26597 0%, #e91e63 100%);
+    padding: 12px 14px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid #0c5bbb;
+    position: relative;
+}
+
+.id-card-logo {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 50%;
+    padding: 2px;
+    border: 2px solid #0c5bbb;
+    flex-shrink: 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.id-card-header-text {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    overflow: hidden;
+}
+
+.id-card-school-name {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #ffffff !important;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    line-height: 1.1;
+    margin: 0;
+    white-space: normal;
+    word-break: break-word;
+    text-shadow: 
+        -1px -1px 0 #0c5bbb,  
+         1px -1px 0 #0c5bbb,
+        -1px  1px 0 #0c5bbb,
+         1px  1px 0 #0c5bbb;
+}
+
+.id-card-subtitle-address {
+    font-size: 0.65rem;
+    font-weight: 700;
+    margin: 2px 0 0 0;
+    color: #ffffff;
+    letter-spacing: 0.2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.id-card-subtitle-managed {
+    font-size: 0.58rem;
+    font-weight: 500;
+    margin: 1px 0 0 0;
+    color: rgba(255, 255, 255, 0.95);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Top Sub-strip for Contact */
+.id-card-contact-strip {
+    background: #e91e63;
+    color: #ffffff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 3px 14px;
+    text-align: center;
+    border-top: 1px dashed rgba(255, 255, 255, 0.35);
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Student ID & Session subheader */
+.id-card-subheader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 14px;
+    background: #ffffff;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.id-card-subheader span {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #1e293b;
+    text-transform: uppercase;
+}
+
+/* Centered capsule badge for IDENTITY CARD */
+.id-card-badge-container {
+    text-align: center;
+    margin: 6px 0;
+}
+
+.id-card-badge {
+    background: #0c5bbb;
+    color: #ffffff;
+    border-radius: 4px;
+    padding: 3px 12px;
+    font-weight: 700;
+    font-size: 0.72rem;
+    display: inline-block;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Card Body Layout */
+.id-card-body {
+    padding: 0 14px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+/* Photo and Stamp container */
+.id-card-photo-wrapper {
+    position: relative;
+    width: 110px;
+    height: 130px;
+    margin: 0 auto 8px auto;
+}
+
+.id-card-photo {
+    width: 110px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2.5px solid #0c5bbb;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background: #f8fafc;
+}
+
+/* Circular Stamp (Absolute position overlapping photo) */
+.id-card-stamp-overlay {
+    position: absolute;
+    left: -20px;
+    bottom: -15px;
+    width: 85px;
+    height: 85px;
+    z-index: 5;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+/* Student Name Styling */
+.id-card-student-name {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #e91e63;
+    text-align: center;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+    font-family: 'Fredoka', sans-serif;
+}
+
+/* Details Section Layout */
+.id-card-details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 10px;
+}
+
+.id-card-detail-row {
+    display: flex;
+    font-size: 0.8rem;
+    line-height: 1.35;
+}
+
+.id-card-detail-label {
+    width: 100px;
+    color: #475569;
+    flex-shrink: 0;
+    font-weight: 500;
+}
+
+.id-card-detail-separator {
+    width: 12px;
+    color: #475569;
+    flex-shrink: 0;
+}
+
+.id-card-detail-value {
+    color: #1e293b;
+    font-weight: 700;
+    flex-grow: 1;
+}
+
+/* Footer Section (Pink) */
+.id-card-footer {
+    background: linear-gradient(135deg, #f26597 0%, #e91e63 100%);
+    padding: 10px 0;
+    text-align: center;
+    border-top: 2px solid #0c5bbb;
+    margin-top: auto;
+}
+
+.id-card-footer-quote {
+    color: #8e0038;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin: 0;
+    letter-spacing: 0.2px;
+}
+
+/* Stamp and Signature elements at the bottom */
+.id-card-bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: auto;
+    padding-bottom: 8px;
+    position: relative;
+}
+
+.id-card-qrcode-box {
+    width: 58px;
+    height: 58px;
+    border: 1px solid #e2e8f0;
+    padding: 2px;
+    background: #ffffff;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.id-card-qrcode-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.id-card-signature-box {
+    position: relative;
+    text-align: center;
+    width: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.id-card-signature-img {
+    height: 40px;
+    max-width: 100px;
+    object-fit: contain;
+    margin-bottom: -5px;
+    z-index: 2;
+    position: relative;
+}
+
+.id-card-signature-label {
+    font-size: 0.6rem;
+    font-weight: 700;
+    color: #0c5bbb;
+    border-top: 1.5px solid #0c5bbb;
+    padding-top: 2px;
+    text-transform: uppercase;
+    width: 100%;
+    letter-spacing: 0.5px;
+}
+
+/* Print CSS properties */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    body {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    .id-card {
+        box-shadow: none !important;
+        border: 1.5px solid #0c5bbb !important;
+        page-break-inside: avoid;
+        margin: 0 auto !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
